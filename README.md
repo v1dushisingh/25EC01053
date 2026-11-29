@@ -26,31 +26,52 @@ Git commit history
 
 
 ## E4. Merge Conflict
-- How the conflict was created
-- How it was resolved
-- Explanation of the version retained
+A merge conflict was deliberately created by modifying the same axis-label line in two different branches. I resolved the conflict by retaining the version with the appropriate axis labels for the test plot, as it was more suitable for the purpose of verifying the plotting setup.
 
 ## E5. GitHub
-- Publishing repository
-- Cloning into another folder
-- Push and pull verification
-- Round-trip commit details
+The repository was cloned into a different folder, a DOB print statement was committed and pushed to GitHub, and the changes were pulled back into the original folder, successfully completing the round trip (Commit hash: b413cd0).
 
 ## E6. Reading Data
+The TCAD-like (I_D-V_{DS}) sweep dataset provided through Google Classroom was loaded using Pandas, and df.columns, df.shape, and df.describe() were used to examine its structure and statistical properties.
 
 ## E7. Output Characteristics
+<img width="1920" height="1440" alt="output_Characteristics" src="https://github.com/user-attachments/assets/62effdb4-6304-456d-bb0b-fc44b4c29911" />
+
 
 ## E8. Output Conductance
+\[
+V_{GS}=5V
+\]
+\[
+g_d \approx 0.68\text{ mS}
+\]
+\[
+\boxed{r_o\approx1.47\text{ k}\Omega}
+\]
+<img width="1920" height="1440" alt="output_conductance" src="https://github.com/user-attachments/assets/08c32e27-386d-43a8-880f-8e201d15709e" />
+
 
 ## E9. Transconductance
+<img width="1200" height="500" alt="Transconductance" src="https://github.com/user-attachments/assets/1158b927-7c1a-4b69-bdcd-797083dc1af4" />
+
 
 ## E10. Threshold Voltage Extraction
+xtrapolated x-intercept: \(V_{GS0}=1.447\text{ V}\)
+Extracted threshold voltage: \({V_T=1.397\text{ V}})
+<img width="2400" height="1500" alt="vt_extraction" src="https://github.com/user-attachments/assets/1007fad2-19e9-4629-a0e6-6768f172a6fb" />
+
 
 ## E11. Diode Characteristics
+<img width="2800" height="1750" alt="diode_iv_characteristics" src="https://github.com/user-attachments/assets/8f620470-ed25-4961-bc6e-8f42a06ce11f" />
+
 
 ## E12. MOSFET ID-VDS Using Equations
 ### a) SPICE Level 1
+<img width="2800" height="2100" alt="ID_VDS_SPICE_Level1" src="https://github.com/user-attachments/assets/62708542-5c8f-42b9-bde7-751245142525" />
+
 ### b) SPICE Level 3
+<img width="2800" height="2100" alt="ID_VDS_SPICE_Level3" src="https://github.com/user-attachments/assets/b3fa9b69-13be-4d97-90ae-6ea7510383e5" />
+
 
 ## How to Run the Scripts
 
