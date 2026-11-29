@@ -93,16 +93,16 @@ Run all scripts from the repository root folder so the data in `E6_Electrical Da
 pip install numpy pandas matplotlib
 ```
 
-| Exercise | Command | Output |
-|----------|---------|--------|
+| Exercise | Command |
+|----------|---------|
 | E1 Setup | `python check_setup.py` | Prints package versions |
-| E7 Output characteristics | `python E7_Output_Characteristics.py` | `<E7 png name>` (300 dpi) |
-| E8 Output conductance | `python E8_Output_Conductance.py` | `<E8 png name>` |
-| E9 Transconductance | `python E9_Transconductance.py` | `<E9 png name>` |
-| E10 Threshold extraction | `python E10_Threshold_Extraction.py` | `<E10 png name>` |
-| E11 Diode characteristics | `python E11_Diode_Char.py` | `<E11 png name>` (350 dpi) |
-| E12a SPICE Level 1 | `python E12_a_MOSFET_Spc_lv1.py` | `<E12a png name>` (350 dpi) |
-| E12b SPICE Level 3 | `python E12_b_MOSFET_Spc_lv3.py` | `<E12b png name>` (350 dpi) |
+| E7 Output characteristics | `python E7_Output_Characteristics.py` |
+| E8 Output conductance | `python E8_Output_Conductance.py` |
+| E9 Transconductance | `python E9_Transconductance.py` |
+| E10 Threshold extraction | `python E10_Threshold_Extraction.py` |
+| E11 Diode characteristics | `python E11_Diode_Char.py` |
+| E12a SPICE Level 1 | `python E12_a_MOSFET_Spc_lv1.py` |
+| E12b SPICE Level 3 | `python E12_b_MOSFET_Spc_lv3.py` |
 
 ## Repository Structure
 
