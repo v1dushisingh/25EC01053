@@ -17,7 +17,7 @@ matplotlib: 3.10.9
 ## E2. First Repository
 The Git repository was initialized, and changes were tracked through successive commits.
 Git Commit History:
-
+```
 * b413cd0 (HEAD -> master, origin/master) Bdat date added
 * 9239884 Add date of birth
 *   b7338e9 Merge branch 'conflict_branch'
@@ -33,7 +33,7 @@ Git Commit History:
 * 6a86613 Change numpy print statement
 * 3f2cf8f Change Python print statement
 * a7c5d72 Initial commit
-
+```
 
 ## E3. Branching
 <img width="822" height="439" alt="image" src="https://github.com/user-attachments/assets/2d6c5d8d-b56c-4a00-b35e-bc143a97eca7" />
