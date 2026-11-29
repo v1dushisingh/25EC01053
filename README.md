@@ -1,16 +1,64 @@
-VSCODE_GIT_GUTHUB_PYTHON
+VSCODE_GIT_GITHUB_PYTHON
 
 ques1-) Setup
+
+ques2-) First Repository
+
+
+# Laboratory Exercises
+
+**Name:** Vidushi Singh
+**Roll Number:** 25EC01053
+**Branch:** Electronics and Communication Engineering
+
+## E1. Setup
 ```text
 Python : 3.10.12
 numpy : 2.2.6
 pandas : 2.3.3
 matplotlib: 3.10.9
 ```
-ques2-) First Repository
+
+## E2. First Repository
+Git commit history
 * 6a86613 Change numpy print statement
 * 3f2cf8f Change Python print statement
 * a7c5d72 Initial commit
 
-Roll no : 25EC01053 
 
+## E3. Branching
+- Branch creation
+- Changes made
+- Merge into main
+- Git graph
+
+## E4. Merge Conflict
+- How the conflict was created
+- How it was resolved
+- Explanation of the version retained
+
+## E5. GitHub
+- Publishing repository
+- Cloning into another folder
+- Push and pull verification
+- Round-trip commit details
+
+## E6. Reading Data
+
+## E7. Output Characteristics
+
+## E8. Output Conductance
+
+## E9. Transconductance
+
+## E10. Threshold Voltage Extraction
+
+## E11. Diode Characteristics
+
+## E12. MOSFET ID-VDS Using Equations
+### a) SPICE Level 1
+### b) SPICE Level 3
+
+## How to Run the Scripts
+
+## Repository Structure
