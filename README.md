@@ -15,7 +15,9 @@ matplotlib: 3.10.9
 ```
 
 ## E2. First Repository
-Git commit history
+The Git repository was initialized, and changes were tracked through successive commits.
+Git Commit History:
+
 * 6a86613 Change numpy print statement
 * 3f2cf8f Change Python print statement
 * a7c5d72 Initial commit
