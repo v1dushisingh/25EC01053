@@ -1,10 +1,5 @@
 VSCODE_GIT_GITHUB_PYTHON
 
-ques1-) Setup
-
-ques2-) First Repository
-
-
 # Laboratory Exercises
 
 **Name:** Vidushi Singh
@@ -27,10 +22,8 @@ Git commit history
 
 
 ## E3. Branching
-- Branch creation
-- Changes made
-- Merge into main
-- Git graph
+<img width="822" height="439" alt="image" src="https://github.com/user-attachments/assets/2d6c5d8d-b56c-4a00-b35e-bc143a97eca7" />
+
 
 ## E4. Merge Conflict
 - How the conflict was created
