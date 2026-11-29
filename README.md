@@ -18,6 +18,18 @@ matplotlib: 3.10.9
 The Git repository was initialized, and changes were tracked through successive commits.
 Git Commit History:
 
+* b413cd0 (HEAD -> master, origin/master) Bdat date added
+* 9239884 Add date of birth
+*   b7338e9 Merge branch 'conflict_branch'
+|\  
+| * ba46a2c (conflict_branch) Y label change
+* | 046ec4b Y label change
+|/  
+*   4381db9 Merge branch 'branch_change'
+|\  
+| * 98cce81 (branch_change) Add Roll no.
+* | 296cdcc Update README
+|/  
 * 6a86613 Change numpy print statement
 * 3f2cf8f Change Python print statement
 * a7c5d72 Initial commit
