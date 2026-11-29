@@ -3,7 +3,9 @@ VSCODE_GIT_GITHUB_PYTHON
 # Laboratory Exercises
 
 **Name:** Vidushi Singh
+
 **Roll Number:** 25EC01053
+
 **Branch:** Electronics and Communication Engineering
 
 ## E1. Setup
@@ -53,15 +55,10 @@ The TCAD-like (I_D-V_{DS}) sweep dataset provided through Google Classroom was l
 
 
 ## E8. Output Conductance
-\[
-V_{GS}=5V
-\]
-\[
-g_d \approx 0.68\text{ mS}
-\]
-\[
-\boxed{r_o\approx1.47\text{ k}\Omega}
-\]
+
+At V_GS = 5 V:
+- g_d ≈ 0.68 mS
+- r_o = 1/g_d ≈ 1.47 kΩ
 <img width="1920" height="1440" alt="output_conductance" src="https://github.com/user-attachments/assets/08c32e27-386d-43a8-880f-8e201d15709e" />
 
 
@@ -70,8 +67,8 @@ g_d \approx 0.68\text{ mS}
 
 
 ## E10. Threshold Voltage Extraction
-xtrapolated x-intercept: \(V_{GS0}=1.447\text{ V}\)
-Extracted threshold voltage: \({V_T=1.397\text{ V}})
+Extrapolated x-intercept: V_GS0 = 1.447 V
+Extracted threshold voltage: V_T = 1.397 V
 <img width="2400" height="1500" alt="vt_extraction" src="https://github.com/user-attachments/assets/1007fad2-19e9-4629-a0e6-6768f172a6fb" />
 
 
