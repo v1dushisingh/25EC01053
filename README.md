@@ -88,5 +88,42 @@ Extracted threshold voltage: \({V_T=1.397\text{ V}})
 
 
 ## How to Run the Scripts
+Run all scripts from the repository root folder so the data in `E6_Electrical Data/` is found.
+
+**Requirements:** Python 3.10, numpy, pandas, matplotlib
+
+```
+pip install numpy pandas matplotlib
+```
+
+| Exercise | Command | Output |
+|----------|---------|--------|
+| E1 Setup | `python check_setup.py` | Prints package versions |
+| E7 Output characteristics | `python E7_Output_Characteristics.py` | `<E7 png name>` (300 dpi) |
+| E8 Output conductance | `python E8_Output_Conductance.py` | `<E8 png name>` |
+| E9 Transconductance | `python E9_Transconductance.py` | `<E9 png name>` |
+| E10 Threshold extraction | `python E10_Threshold_Extraction.py` | `<E10 png name>` |
+| E11 Diode characteristics | `python E11_Diode_Char.py` | `<E11 png name>` (350 dpi) |
+| E12a SPICE Level 1 | `python E12_a_MOSFET_Spc_lv1.py` | `<E12a png name>` (350 dpi) |
+| E12b SPICE Level 3 | `python E12_b_MOSFET_Spc_lv3.py` | `<E12b png name>` (350 dpi) |
 
 ## Repository Structure
+
+```
+25EC01053/
+├── E6_Electrical Data/        # datasets from Google Classroom
+│   ├── E6_read_data.py
+│   ├── Diode_IV_Temperature.csv           
+│   ├── MOSFET_ID_VDS.csv           
+│   └── MOSFET_ID_VGS.csv           
+├── E7_Output_Characteristics.py
+├── E8_Output_Conductance.py
+├── E9_Transconductance.py
+├── E10_Threshold_Extraction.py
+├── E11_Diode_Char.py
+├── E12_a_MOSFET_Spc_lv1.py
+├── E12_b_MOSFET_Spc_lv3.py
+├── check_setup.py
+├── .gitignore
+└── README.md
+```
